@@ -1,0 +1,508 @@
+{
+ "swebench": {
+  "agents": 39,
+  "tasks": 500,
+  "score_min": 0.09,
+  "score_max": 0.768,
+  "full_run_cost_usd_min_median_max": [
+   14.04,
+   166.83,
+   565.64
+  ]
+ },
+ "A1_band_shares": {
+  "easy": {
+   "task_share_pct": 53.8,
+   "cost_share_pct": 39.3,
+   "cost_per_task_vs_average": 0.73
+  },
+  "hard": {
+   "task_share_pct": 24.8,
+   "cost_share_pct": 34.8,
+   "cost_per_task_vs_average": 1.4
+  },
+  "mid": {
+   "task_share_pct": 21.4,
+   "cost_share_pct": 25.9,
+   "cost_per_task_vs_average": 1.21
+  }
+ },
+ "A1_mid_agents_where_cost_share_exceeds_task_share": "39 of 39",
+ "cost_predictability_spearman_median": 0.7,
+ "A2_loao": {
+  "0.05": {
+   "random": {
+    "spearman": 0.87,
+    "kendall": 0.707,
+    "mae_pp": 4.668,
+    "real_cost_pct": 5.032,
+    "n_tasks": 25.95
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.862,
+    "kendall": 0.683,
+    "mae_pp": 6.968,
+    "real_cost_pct": 4.928,
+    "n_tasks": 21.153
+   },
+   "information p(1-p)": {
+    "spearman": 0.896,
+    "kendall": 0.721,
+    "mae_pp": 7.662,
+    "real_cost_pct": 5.087,
+    "n_tasks": 20.974
+   },
+   "information per dollar": {
+    "spearman": 0.906,
+    "kendall": 0.748,
+    "mae_pp": 5.968,
+    "real_cost_pct": 5.609,
+    "n_tasks": 49.564
+   },
+   "cheapest first": {
+    "spearman": 0.741,
+    "kendall": 0.572,
+    "mae_pp": 5.766,
+    "real_cost_pct": 5.392,
+    "n_tasks": 68.462
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.868,
+    "kendall": 0.705,
+    "mae_pp": 4.617,
+    "real_cost_pct": 5.601,
+    "n_tasks": 31.231
+   }
+  },
+  "0.1": {
+   "random": {
+    "spearman": 0.92,
+    "kendall": 0.772,
+    "mae_pp": 3.765,
+    "real_cost_pct": 10.019,
+    "n_tasks": 50.744
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.878,
+    "kendall": 0.706,
+    "mae_pp": 6.512,
+    "real_cost_pct": 9.919,
+    "n_tasks": 41.759
+   },
+   "information p(1-p)": {
+    "spearman": 0.908,
+    "kendall": 0.746,
+    "mae_pp": 6.555,
+    "real_cost_pct": 10.022,
+    "n_tasks": 43.128
+   },
+   "information per dollar": {
+    "spearman": 0.939,
+    "kendall": 0.805,
+    "mae_pp": 3.733,
+    "real_cost_pct": 10.843,
+    "n_tasks": 88.538
+   },
+   "cheapest first": {
+    "spearman": 0.879,
+    "kendall": 0.708,
+    "mae_pp": 4.017,
+    "real_cost_pct": 10.859,
+    "n_tasks": 118.487
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.922,
+    "kendall": 0.781,
+    "mae_pp": 3.571,
+    "real_cost_pct": 10.836,
+    "n_tasks": 57.271
+   }
+  },
+  "0.2": {
+   "random": {
+    "spearman": 0.957,
+    "kendall": 0.841,
+    "mae_pp": 2.58,
+    "real_cost_pct": 20.026,
+    "n_tasks": 100.662
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.916,
+    "kendall": 0.76,
+    "mae_pp": 5.127,
+    "real_cost_pct": 19.883,
+    "n_tasks": 82.742
+   },
+   "information p(1-p)": {
+    "spearman": 0.941,
+    "kendall": 0.792,
+    "mae_pp": 4.845,
+    "real_cost_pct": 19.842,
+    "n_tasks": 83.128
+   },
+   "information per dollar": {
+    "spearman": 0.988,
+    "kendall": 0.924,
+    "mae_pp": 2.172,
+    "real_cost_pct": 21.092,
+    "n_tasks": 158.179
+   },
+   "cheapest first": {
+    "spearman": 0.975,
+    "kendall": 0.884,
+    "mae_pp": 2.36,
+    "real_cost_pct": 21.302,
+    "n_tasks": 197.769
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.956,
+    "kendall": 0.845,
+    "mae_pp": 2.6,
+    "real_cost_pct": 21.084,
+    "n_tasks": 108.627
+   }
+  },
+  "0.3": {
+   "random": {
+    "spearman": 0.972,
+    "kendall": 0.874,
+    "mae_pp": 2.152,
+    "real_cost_pct": 30.059,
+    "n_tasks": 150.753
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.937,
+    "kendall": 0.794,
+    "mae_pp": 4.574,
+    "real_cost_pct": 25.872,
+    "n_tasks": 107.077
+   },
+   "information p(1-p)": {
+    "spearman": 0.94,
+    "kendall": 0.802,
+    "mae_pp": 4.008,
+    "real_cost_pct": 29.862,
+    "n_tasks": 124.282
+   },
+   "information per dollar": {
+    "spearman": 0.986,
+    "kendall": 0.922,
+    "mae_pp": 1.804,
+    "real_cost_pct": 31.198,
+    "n_tasks": 214.846
+   },
+   "cheapest first": {
+    "spearman": 0.98,
+    "kendall": 0.897,
+    "mae_pp": 2.077,
+    "real_cost_pct": 31.09,
+    "n_tasks": 260.949
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.971,
+    "kendall": 0.875,
+    "mae_pp": 2.087,
+    "real_cost_pct": 31.19,
+    "n_tasks": 159.076
+   }
+  }
+ },
+ "A2_loao_spearman_gain_info_per_dollar_minus_matched_random": {
+  "0.05": {
+   "median": 0.035,
+   "ci95": [
+    -0.067,
+    0.19
+   ]
+  },
+  "0.1": {
+   "median": 0.015,
+   "ci95": [
+    -0.063,
+    0.122
+   ]
+  },
+  "0.2": {
+   "median": 0.032,
+   "ci95": [
+    -0.003,
+    0.097
+   ]
+  },
+  "0.3": {
+   "median": 0.015,
+   "ci95": [
+    -0.014,
+    0.066
+   ]
+  }
+ },
+ "A3_temporal_split": {
+  "cut_date": 20251124,
+  "train_agents": 18,
+  "test_agents": 21,
+  "train_mean_score": 0.489,
+  "test_mean_score": 0.674
+ },
+ "A3_temporal": {
+  "0.05": {
+   "random": {
+    "spearman": 0.71,
+    "kendall": 0.539,
+    "mae_pp": 5.371,
+    "real_cost_pct": 5.117,
+    "n_tasks": 26.057
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.698,
+    "kendall": 0.532,
+    "mae_pp": 4.645,
+    "real_cost_pct": 4.78,
+    "n_tasks": 23.724
+   },
+   "information p(1-p)": {
+    "spearman": 0.589,
+    "kendall": 0.411,
+    "mae_pp": 10.425,
+    "real_cost_pct": 5.273,
+    "n_tasks": 23.0
+   },
+   "information per dollar": {
+    "spearman": 0.843,
+    "kendall": 0.641,
+    "mae_pp": 3.97,
+    "real_cost_pct": 5.919,
+    "n_tasks": 60.0
+   },
+   "cheapest first": {
+    "spearman": 0.643,
+    "kendall": 0.471,
+    "mae_pp": 4.857,
+    "real_cost_pct": 6.307,
+    "n_tasks": 74.0
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.711,
+    "kendall": 0.535,
+    "mae_pp": 5.408,
+    "real_cost_pct": 5.911,
+    "n_tasks": 32.436
+   }
+  },
+  "0.1": {
+   "random": {
+    "spearman": 0.791,
+    "kendall": 0.616,
+    "mae_pp": 4.118,
+    "real_cost_pct": 10.075,
+    "n_tasks": 51.029
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.804,
+    "kendall": 0.626,
+    "mae_pp": 3.399,
+    "real_cost_pct": 9.479,
+    "n_tasks": 46.817
+   },
+   "information p(1-p)": {
+    "spearman": 0.773,
+    "kendall": 0.612,
+    "mae_pp": 8.073,
+    "real_cost_pct": 10.251,
+    "n_tasks": 45.0
+   },
+   "information per dollar": {
+    "spearman": 0.959,
+    "kendall": 0.852,
+    "mae_pp": 2.991,
+    "real_cost_pct": 11.671,
+    "n_tasks": 106.0
+   },
+   "cheapest first": {
+    "spearman": 0.778,
+    "kendall": 0.603,
+    "mae_pp": 4.368,
+    "real_cost_pct": 12.381,
+    "n_tasks": 126.0
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.789,
+    "kendall": 0.623,
+    "mae_pp": 4.134,
+    "real_cost_pct": 11.662,
+    "n_tasks": 60.548
+   }
+  },
+  "0.2": {
+   "random": {
+    "spearman": 0.875,
+    "kendall": 0.72,
+    "mae_pp": 3.223,
+    "real_cost_pct": 20.111,
+    "n_tasks": 101.124
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.856,
+    "kendall": 0.701,
+    "mae_pp": 2.507,
+    "real_cost_pct": 18.851,
+    "n_tasks": 92.986
+   },
+   "information p(1-p)": {
+    "spearman": 0.889,
+    "kendall": 0.737,
+    "mae_pp": 2.711,
+    "real_cost_pct": 19.603,
+    "n_tasks": 93.0
+   },
+   "information per dollar": {
+    "spearman": 0.932,
+    "kendall": 0.804,
+    "mae_pp": 3.248,
+    "real_cost_pct": 22.953,
+    "n_tasks": 184.0
+   },
+   "cheapest first": {
+    "spearman": 0.96,
+    "kendall": 0.852,
+    "mae_pp": 3.298,
+    "real_cost_pct": 22.879,
+    "n_tasks": 205.0
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.868,
+    "kendall": 0.72,
+    "mae_pp": 3.144,
+    "real_cost_pct": 22.945,
+    "n_tasks": 117.348
+   }
+  },
+  "0.3": {
+   "random": {
+    "spearman": 0.916,
+    "kendall": 0.782,
+    "mae_pp": 2.866,
+    "real_cost_pct": 30.199,
+    "n_tasks": 150.886
+   },
+   "mid-range (30-70%)": {
+    "spearman": 0.886,
+    "kendall": 0.741,
+    "mae_pp": 2.102,
+    "real_cost_pct": 28.249,
+    "n_tasks": 138.881
+   },
+   "information p(1-p)": {
+    "spearman": 0.894,
+    "kendall": 0.746,
+    "mae_pp": 2.051,
+    "real_cost_pct": 29.51,
+    "n_tasks": 141.0
+   },
+   "information per dollar": {
+    "spearman": 0.949,
+    "kendall": 0.842,
+    "mae_pp": 2.285,
+    "real_cost_pct": 33.327,
+    "n_tasks": 243.0
+   },
+   "cheapest first": {
+    "spearman": 0.966,
+    "kendall": 0.871,
+    "mae_pp": 2.795,
+    "real_cost_pct": 33.857,
+    "n_tasks": 266.0
+   },
+   "random, same real $ as info per $": {
+    "spearman": 0.901,
+    "kendall": 0.771,
+    "mae_pp": 2.858,
+    "real_cost_pct": 33.318,
+    "n_tasks": 168.436
+   }
+  }
+ },
+ "A3_temporal_spearman_gain_info_per_dollar_minus_matched_random": {
+  "0.05": {
+   "median": 0.104,
+   "ci95": [
+    -0.168,
+    0.562
+   ]
+  },
+  "0.1": {
+   "median": 0.153,
+   "ci95": [
+    -0.015,
+    0.466
+   ]
+  },
+  "0.2": {
+   "median": 0.05,
+   "ci95": [
+    -0.08,
+    0.3
+   ]
+  },
+  "0.3": {
+   "median": 0.033,
+   "ci95": [
+    -0.089,
+    0.278
+   ]
+  }
+ },
+ "tbench": {
+  "agents": 96,
+  "tasks": 89,
+  "share_of_agent_task_cells_that_are_not_0_or_1_pct": 34.0,
+  "single_run_score_sd_pp_median": 2.79,
+  "spearman_two_independent_full_runs": 0.977,
+  "spearman_one_full_run_vs_5trial_mean": 0.987,
+  "adjacent_pairs_separable_by_one_run_each": "0 of 95"
+ },
+ "B2_tasks_vs_repeats": {
+  "22 trials": {
+   "22 tasks x 1 runs": {
+    "mae_pp": 7.11,
+    "spearman": 0.93
+   },
+   "11 tasks x 2 runs": {
+    "mae_pp": 9.43,
+    "spearman": 0.901
+   },
+   "4 tasks x 5 runs": {
+    "mae_pp": 15.77,
+    "spearman": 0.802
+   }
+  },
+  "44 trials": {
+   "44 tasks x 1 runs": {
+    "mae_pp": 4.44,
+    "spearman": 0.968
+   },
+   "22 tasks x 2 runs": {
+    "mae_pp": 6.24,
+    "spearman": 0.951
+   },
+   "8 tasks x 5 runs": {
+    "mae_pp": 10.62,
+    "spearman": 0.895
+   }
+  }
+ },
+ "B3_subset_vs_noise_floor_30pct_tasks": {
+  "random": {
+   "spearman": 0.936,
+   "mae_pp": 5.038
+  },
+  "mid-range (30-70%)": {
+   "spearman": 0.948,
+   "mae_pp": 4.596
+  },
+  "full single run": {
+   "spearman": 0.987,
+   "mae_pp": 2.151
+  }
+ }
+}

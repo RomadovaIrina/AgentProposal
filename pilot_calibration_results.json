@@ -1,0 +1,25 @@
+{
+  "seed": 20261207,
+  "train_runs": 18,
+  "test_runs": 21,
+  "tasks": 500,
+  "budget_fraction": 0.1,
+  "price_draws": 1000,
+  "ranking_draws": 100,
+  "probes": {
+    "10": {
+      "median_probe_share_of_allowance_pct": 19.370114311986406,
+      "p90_probe_share_of_allowance_pct": 27.724246027146307,
+      "median_abs_relative_full_cost_error_pct": 16.181691881251304,
+      "median_ranking_spearman": 0.9230021441655449,
+      "median_actual_full_cost_pct": 12.051621896555911
+    },
+    "20": {
+      "median_probe_share_of_allowance_pct": 39.30132387366063,
+      "p90_probe_share_of_allowance_pct": 50.58977537603452,
+      "median_abs_relative_full_cost_error_pct": 11.458688595276488,
+      "median_ranking_spearman": 0.8983107809284518,
+      "median_actual_full_cost_pct": 11.103816025655767
+    }
+  }
+}
